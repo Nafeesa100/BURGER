@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Burger Logo">
+        </div>
+
+        <nav class="nav-links">
+            <a href="#" class="active">Burger Builder</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+
+    <main class="builder-container">
+
+
+        <section class="burger-preview">
+            <div class="burger">
+                <div class="bread-top">
+                    <div class="seed seed1"></div>
+                    <div class="seed seed2"></div>
+                    <div class="seed seed3"></div>
+                    <div class="seed seed4"></div>
+                    <div class="seed seed5"></div>
+                </div>
+
+                <p class="no-ingredients">No Ingredients Added</p>
+
+                <div class="bread-bottom"></div>
+            </div>
+        </section>
+
+
+        <section class="controls-section">
+            <p class="price">Current price: <strong id="price">$3.00</strong></p>
+
+            <div class="controls">
+                <div class="control" data-ingredient="lettuce">
+                    <span class="ingredient">Lettuce</span>
+                    <button class="less">Less</button>
+                    <button class="more">More</button>
+                </div>
+
+                <div class="control" data-ingredient="bacon">
+                    <span class="ingredient">Bacon</span>
+                    <button class="less">Less</button>
+                    <button class="more">More</button>
+                </div>
+
+                <div class="control" data-ingredient="cheese">
+                    <span class="ingredient">Cheese</span>
+                    <button class="less">Less</button>
+                    <button class="more">More</button>
+                </div>
+
+                <div class="control" data-ingredient="meat">
+                    <span class="ingredient">Meat</span>
+                    <button class="less">Less</button>
+                    <button class="more">More</button>
+                </div>
+            </div>
+
+            <button class="order-btn" onclick="window.location.href='Signup.html'">
+                SIGN UP TO ORDER
+            </button>
+        </section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

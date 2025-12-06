@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Burger Logo">
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Burger Builder</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="form-container">
+        <form id="signupForm" class="form-box" autocomplete="off">
+            <h2>Create account</h2>
+
+            <label for="signupEmail">E-mail Address</label>
+            <input id="signupEmail" type="email" placeholder="E-mail Address" required>
+
+            <label for="signupPassword">Password</label>
+            <input id="signupPassword" type="password" placeholder="Password" required minlength="6">
+
+            <button type="submit" class="submit-btn">SUBMIT</button>
+
+            <p class="signin-link">Already have an account? <a href="login.html">SIGN IN</a></p>
+
+            <div id="signupMessage" class="message"></div>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
